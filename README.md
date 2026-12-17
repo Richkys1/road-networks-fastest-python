@@ -1,8 +1,9 @@
 # 32 Road Networks: Fastest Python Shortest Paths
 
-![make.fun bounty](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)
-![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Richkys1/road-networks-fastest-python/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Richkys1/road-networks-fastest-python/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Richkys1/road-networks-fastest-python/rank.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Richkys1/road-networks-fastest-python/reward.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+
 
 Entry for the make.fun bounty
 [32 Road Networks: Fastest Python Shortest Paths](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
